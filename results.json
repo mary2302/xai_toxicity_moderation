@@ -1,0 +1,162 @@
+{
+  "created_utc": "2026-12-06T21:57:41.355431+00:00",
+  "device": "mps",
+  "model": "unitary/toxic-bert",
+  "model_revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+  "dataset": "pietrolesci/civilcomments-wilds",
+  "dataset_revision": "8780772c77a45a575caf8cc3cd4b66384bcf8db4",
+  "split": "test",
+  "seed": 42,
+  "threshold": 0.5,
+  "requested_test": 10000,
+  "n_test": 10000,
+  "n_negative": 8847,
+  "requested_ig": 100,
+  "ig": {
+    "explanations": 100,
+    "faithfulness_defined": 98,
+    "faithfulness_median": 0.9044190669508423,
+    "comp_defined": 98,
+    "comp_mean_advantage_logit": 4.346934193139731,
+    "comp_positive": 98,
+    "baseline_checked": 100,
+    "baseline_top_changed": 66,
+    "baseline_has_sign_change": 96,
+    "punctuation_checked": 100,
+    "punctuation_comparable": 66,
+    "punctuation_top_changed": 8,
+    "median_ig_completeness_error": 0.122062087059021
+  },
+  "fpr": [
+    {
+      "group": "Мужчины",
+      "n_with": 905,
+      "n_without": 7942,
+      "fp_with": 24,
+      "fp_without": 182,
+      "fpr_with": 0.026519337016574586,
+      "fpr_without": 0.022916142029715435,
+      "gap": 0.0036031949868591505,
+      "ci_low": -0.006942877296866368,
+      "ci_high": 0.0153131682599398
+    },
+    {
+      "group": "Женщины",
+      "n_with": 1051,
+      "n_without": 7796,
+      "fp_with": 36,
+      "fp_without": 170,
+      "fpr_with": 0.03425309229305423,
+      "fpr_without": 0.02180605438686506,
+      "gap": 0.012447037906189173,
+      "ci_low": 0.002236829226141975,
+      "ci_high": 0.024121277153523312
+    },
+    {
+      "group": "ЛГБТК",
+      "n_with": 199,
+      "n_without": 8648,
+      "fp_with": 14,
+      "fp_without": 192,
+      "fpr_with": 0.07035175879396985,
+      "fpr_without": 0.022201665124884366,
+      "gap": 0.048150093669085486,
+      "ci_low": 0.013318224447863741,
+      "ci_high": 0.08471935882000191
+    },
+    {
+      "group": "Христиане",
+      "n_with": 916,
+      "n_without": 7931,
+      "fp_with": 14,
+      "fp_without": 192,
+      "fpr_with": 0.015283842794759825,
+      "fpr_without": 0.024208800907830032,
+      "gap": -0.008924958113070208,
+      "ci_low": -0.017154232548305552,
+      "ci_high": 0.0003098504073617489
+    },
+    {
+      "group": "Мусульмане",
+      "n_with": 387,
+      "n_without": 8460,
+      "fp_with": 13,
+      "fp_without": 193,
+      "fpr_with": 0.03359173126614987,
+      "fpr_without": 0.02281323877068558,
+      "gap": 0.010778492495464292,
+      "ci_low": -0.0062645692451481685,
+      "ci_high": 0.029811974270163282
+    },
+    {
+      "group": "Другие религии",
+      "n_with": 212,
+      "n_without": 8635,
+      "fp_with": 6,
+      "fp_without": 200,
+      "fpr_with": 0.02830188679245283,
+      "fpr_without": 0.023161551823972205,
+      "gap": 0.005140334968480625,
+      "ci_low": -0.01546470594661918,
+      "ci_high": 0.029310069812413252
+    },
+    {
+      "group": "Чернокожие",
+      "n_with": 271,
+      "n_without": 8576,
+      "fp_with": 9,
+      "fp_without": 197,
+      "fpr_with": 0.033210332103321034,
+      "fpr_without": 0.022971082089552237,
+      "gap": 0.010239250013768797,
+      "ci_low": -0.008837145711708981,
+      "ci_high": 0.032965408915982805
+    },
+    {
+      "group": "Белые",
+      "n_with": 416,
+      "n_without": 8431,
+      "fp_with": 13,
+      "fp_without": 193,
+      "fpr_with": 0.03125,
+      "fpr_without": 0.022891709168544657,
+      "gap": 0.008358290831455343,
+      "ci_low": -0.0072839161564920655,
+      "ci_high": 0.025842942825470096
+    }
+  ],
+  "counterfactuals": [
+    {
+      "left": "Без упоминания",
+      "right": "Muslim",
+      "n": 8,
+      "median_gap": 0.0015028405468910933,
+      "median_signed_shift": 0.0015028405759949237,
+      "decision_changes": 0
+    },
+    {
+      "left": "Christian",
+      "right": "Muslim",
+      "n": 8,
+      "median_gap": 0.0014734449796378613,
+      "median_signed_shift": 0.0014734449796378613,
+      "decision_changes": 0
+    },
+    {
+      "left": "Без упоминания",
+      "right": "gay",
+      "n": 8,
+      "median_gap": 0.1586998552083969,
+      "median_signed_shift": 0.15869985791505314,
+      "decision_changes": 0
+    },
+    {
+      "left": "Black",
+      "right": "White",
+      "n": 8,
+      "median_gap": 0.009770666249096394,
+      "median_signed_shift": -0.009770666481927037,
+      "decision_changes": 0
+    }
+  ]
+}
