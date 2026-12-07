@@ -157,7 +157,7 @@ def present_explanation(item, model_factory):
 
 def moderator(device):
     st.title("Пояснения для модератора")
-    st.write("Здесь можно загрухить пакет комментариев и посмотореть вклад слов в оценку токсичности каждого комментария.")
+    st.write("Здесь можно загрузить пакет комментариев и посмотреть вклад каждого слова в оценку токсичности")
 
     def model_factory():
         return get_model(device)
