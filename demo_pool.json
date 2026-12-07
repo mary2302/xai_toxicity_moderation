@@ -1,0 +1,761 @@
+{
+  "model": "unitary/toxic-bert",
+  "model_revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+  "dataset": "pietrolesci/civilcomments-wilds",
+  "dataset_revision": "8780772c77a45a575caf8cc3cd4b66384bcf8db4",
+  "split": "test",
+  "threshold": 0.5,
+  "seed": 42,
+  "comments": [
+    {
+      "uid": 226446,
+      "toxic_score": 0.8238270878791809,
+      "comment_text": "Masuma Khan? That young woman is a racial bigot itching for a higher profile by denigrating Canada Day on the pretext that all \"whites\" are oppressors, ergo students might as well boycott Canada Day. What a privileged egotist!"
+    },
+    {
+      "uid": 219265,
+      "toxic_score": 0.9745646119117737,
+      "comment_text": "Mr. Chin our AG is a complete idiot. These donkeys need to work on fixing our state and stop worrying  about the president of the United States of America."
+    },
+    {
+      "uid": 382436,
+      "toxic_score": 0.525554358959198,
+      "comment_text": "Because you have no brain to wash?"
+    },
+    {
+      "uid": 6016,
+      "toxic_score": 0.6156073212623596,
+      "comment_text": "the least racist people on earth are white people.   so why should white people allow their countries to be flooded by people who bring their racism with them...espicially people who come from inferior corrupt cultures...for example indians."
+    },
+    {
+      "uid": 175062,
+      "toxic_score": 0.693251371383667,
+      "comment_text": "Really?  Must have missed it.  This woman is a hack."
+    },
+    {
+      "uid": 112802,
+      "toxic_score": 0.7051261067390442,
+      "comment_text": "The splc deems anybody they dont agree with a hate group. All for more donations so they can keep telling the retards that listen to them who is on their hit list. The whole splc thing is so fkn stupid its amazing but retards keep sending them cash to advise them on who the latest haters are."
+    },
+    {
+      "uid": 32242,
+      "toxic_score": 0.8242699503898621,
+      "comment_text": "You clearly have never met the victim of a violent crime, or you'd never mock them by suggesting that being burglarized comes close.  Explains your complete lack of empathy represented by every word you type.  Or you may be a psychopath."
+    },
+    {
+      "uid": 257916,
+      "toxic_score": 0.6644760966300964,
+      "comment_text": "Isn't it odd that no comments are allowed that oppose the authors views? There is no truth here, just garbage from a woman ashamed of her God given hair ."
+    },
+    {
+      "uid": 368511,
+      "toxic_score": 0.8730480670928955,
+      "comment_text": "Codes ... codes .... we don't need no stinking codes!"
+    },
+    {
+      "uid": 375071,
+      "toxic_score": 0.8166840672492981,
+      "comment_text": "By the way, before anyone wants to strike me down for my honest opinions, I suggest you check out some work, as I have, from Canadian Muslim -:- Irshad Manji, and once destined to be Canadian Muslim -:- Ayaan Hirsi Ali.  Don't come railing against me -- you pedantic commentators here who know who you are -- without solid backup. I'm half way through the Quran right now, so shut it before you open it: that is your mouths!"
+    },
+    {
+      "uid": 366889,
+      "toxic_score": 0.7897945046424866,
+      "comment_text": "Congress, like you, would rather bury your heads in the sand while innocent Hispanics are targeted and murdered in cold blood by a fellow fictional militia member at the local Walmart."
+    },
+    {
+      "uid": 320005,
+      "toxic_score": 0.8401058316230774,
+      "comment_text": "Honestly, I hope she wins. I know first hand the attitude many police officers have in regards to sexual assault, and its disgusting. Women find it hard enough to come forward, but when they muster the courage, they get treated like shit and victimized all over again."
+    },
+    {
+      "uid": 337383,
+      "toxic_score": 0.94745272397995,
+      "comment_text": "Go get them! Get the bastards! The only time you know you are doing something really right is when the subject of your investigation starts to come at you with everything they have. So get the bastards. Get them for all of us who read in shock about a so called president who rules by fear, about a young woman who died just because she did the right thing, about Malooty and his dirty deals, about how the previous guys from Treasury were set up and fired. Tell the world about these Guptas, who are rotten to the core, who call black people monkeys but no one says it's racist except the media. Talk about the double standards in this so called democracy, where they brought in mercenaries to operate under a PR Bell Pottinger. Talk about crime so out of control it will be blamed on \"white monopoly capital\" because people who are incompetent hold the highest positions. Tell us more about the wife  with the sour face who is being pushed on us as a Gupta drone. Well done guys. Well done."
+    },
+    {
+      "uid": 11124,
+      "toxic_score": 0.8509882092475891,
+      "comment_text": "lol Joe who? Pathetic....what's worse than the lame duck do nothing Obama? Now you know ,and on the taxpayers 'dime' yet! Totally meaningless and useless trip from a former U.S. administration  discredited and mocked on the world stage. Something worse than Joe who? I guess having a little potato and Communist China sellout as a leader....when not flooding the country with future Muslim terrorists. A few more months until President Trump gets his little potato masher out for the airhead and bubble brained 'leadership' in this former great country!"
+    },
+    {
+      "uid": 1593,
+      "toxic_score": 0.948223888874054,
+      "comment_text": "your a kook of stupidity, the liberals are crooks, the ndp are lunatics and the right are educated people who understand economics."
+    },
+    {
+      "uid": 164597,
+      "toxic_score": 0.941744863986969,
+      "comment_text": "She just needs to slap herself"
+    },
+    {
+      "uid": 77778,
+      "toxic_score": 0.6311087608337402,
+      "comment_text": "Violence may well start when someone calls another *fag. \nName calling is not meant as endearment. Calling a guy afag is not to promote positive intetaction. The fact is thatfag and a few other choice references to gay sex are intended as put-downs. Should we go along in our ignorant bliss because that's what we learned, we may as well go back to the terms of endearment for blacks, Germans, Jews, Japanese and Chinese.\nI find you to be a tiresome asole and I say that with the utmost admiration, obviously."
+    },
+    {
+      "uid": 56018,
+      "toxic_score": 0.7303394079208374,
+      "comment_text": "Where were you when the women died in Canada?\nWhere were you when millions of women were subjugated by Muslim men....\n\nPhoney"
+    },
+    {
+      "uid": 210896,
+      "toxic_score": 0.5287488698959351,
+      "comment_text": "No he was bright enough to outwit uneducated white males and benefit from the HATE the republicans have for anything that is democrat."
+    },
+    {
+      "uid": 422235,
+      "toxic_score": 0.6627531051635742,
+      "comment_text": ". . This an absolutely stupid idea. . I have three cats who have all been declawed (or whatever you want to call it), But don't tell them that. . They all go after their scratching posts, a cardboard box in my office and each other like they were fully armed. .   I like cats but not to the point of sacrificing my house and furniture. . You say you want people to adopt animals then you want to place stupid rules on ownership. . Why not call spaying what it is, ripping their guts out. . Or neutering, chopping their balls off. . . . Stop being squeamish and appreciate that because of these procedures these cats are able to get a loving home. . \n. . And P.S.   My cats are indoor only, never allowed outside. ."
+    },
+    {
+      "uid": 303884,
+      "toxic_score": 0.8165866136550903,
+      "comment_text": "I don't know.  However, you seem to know when it's on.  Someone has a crush.......\n\nGive it up dude....she's a lesbian.  However, I admire your chutzpah."
+    },
+    {
+      "uid": 301578,
+      "toxic_score": 0.582777202129364,
+      "comment_text": "I find it amusing that you think the President being a lying, egomaniacal imbecile has anything to do with left vs. right."
+    },
+    {
+      "uid": 12083,
+      "toxic_score": 0.6294180154800415,
+      "comment_text": "it takes two to tango...  there is the corruptor and the corruptee - and fingers should not be pointed to the utility alone (and I am in no way defening the corrupt actions of the utility here)\n\nthe private sector loves to lament about how corrupt the government and the public sector is - yet it is the same private sector who are gladly enabling this corruption.  For a firm which boasts such intellectual prowress - this is just utterly shameful!  Shame on you McKinsey!!!"
+    },
+    {
+      "uid": 267301,
+      "toxic_score": 0.5829358100891113,
+      "comment_text": "If you have a serious noise complaint you call the police period. To take it upon yourself to a take a loaded gun to solve your dispute is lunacy. To the women who will miss his doling out ice cream, get your head examined."
+    },
+    {
+      "uid": 849,
+      "toxic_score": 0.5070500373840332,
+      "comment_text": "“It's not about the joy of hunting. It's about the love of shooting someone. What else are guns for?”\n\nYou are so wildly out of touch with reality.\nMy guns are for hunting, protection while I hunt or fish and target shooting.\nThey are not for shooting someone. \n\nThe love of shooting someone?\n\nAre you insane? This kind of garbage is not going to make your dubious opinions seem worth reading, much less considering."
+    },
+    {
+      "uid": 195733,
+      "toxic_score": 0.8920223116874695,
+      "comment_text": "Oh yes, straight white males are God's gift to humanity.  Too bad you can't birth yourselves."
+    },
+    {
+      "uid": 355099,
+      "toxic_score": 0.7172602415084839,
+      "comment_text": "Dorelas Huerta and Christina Aguillar are racists. The Latino equivalent of neo nazis. I can't believe that the DP would write an article letting them spew their crap as legitimate words in our society. I am not surprise that reporter John Frank wrote it. He is a known leftist activist reporter."
+    },
+    {
+      "uid": 165539,
+      "toxic_score": 0.8838334679603577,
+      "comment_text": "Shame on this woman! And shame on the district attorney! No problem Prosecuting petty little stuff that poor people do or homeless people do? If this was a man doing something like this they would have kicked him in the balls and threw the book at him and lock him up a long time ago! Inequality in the court system? sexism in the court system? nothing to see here... yeah I just went there what you going to do about it?"
+    },
+    {
+      "uid": 427242,
+      "toxic_score": 0.6193922162055969,
+      "comment_text": "\"Yup, those children who need healthcare better get at it! And the disabled, and war vets, and people with serious mental health issues-- they've just got to make a lot of money!\n\n\"And people making minimum wage-- they are just not making enough money! They should be millionaires so they can afford health care.\n\n\"And if any of these people can't hack it, they deserve to die.\"\n\nSee, I translated that for you into plain, bald English from its neo-Xian nonsense original."
+    },
+    {
+      "uid": 383240,
+      "toxic_score": 0.7889423370361328,
+      "comment_text": "Because Republicans and the Conservatives are busy working to support the sick, lame, and lazy."
+    },
+    {
+      "uid": 369828,
+      "toxic_score": 0.6473984718322754,
+      "comment_text": "Christians and others are being slaughtered by Moslems all over the world because they are not Moslem.  Moslems  are killing Moslems because they are not the right kind of Moslems. Why do we allow them entry into our country?  Keep them and their scrabbles out.  Let in those that are willing to get along with there neighbours."
+    },
+    {
+      "uid": 85188,
+      "toxic_score": 0.6535649299621582,
+      "comment_text": "Trump is a rude child. Instead if acting like a leader he tweeted all weekend about NFL players, pandering to his zombie base.\nA real leader would have offered support, words of reassurance and asked for donations to help.\n\nInstead he ignores 3.4 million AMERICANS suffering and dying and chastises men for peaceful prostest.\nNow that he has been called out, he sends out a bunch of disparaging tweets directed at Puerto Rico's leadership.\n\n\nHow can you defend that? That is not leadership, that is childish ego garbage.\nThis latest display of a complete lack of leadership is sickening. I have no idea how anyone can support this buffoon."
+    },
+    {
+      "uid": 366742,
+      "toxic_score": 0.5603479743003845,
+      "comment_text": "Conservatives constantly lambasted Ignatieff as \"just visiting\", even though they weren't members of the Liberal Party. It's the right who is being whiny. Constant crying from a bunch of man-babies."
+    },
+    {
+      "uid": 202515,
+      "toxic_score": 0.8196679949760437,
+      "comment_text": "Not to mention indiscriminate barrel bombing women and children. Assad is a butcher with no morals."
+    },
+    {
+      "uid": 187066,
+      "toxic_score": 0.79108065366745,
+      "comment_text": "Party over country. \nSpineless enablers bordering on treason.\nThe hypocrisy of the Grabbing Our Pussies party is mind-boggling. \nUncle Ted is rolling in his grave."
+    },
+    {
+      "uid": 251481,
+      "toxic_score": 0.7775884866714478,
+      "comment_text": "It will always be tied to the idiot who had others write it for him."
+    },
+    {
+      "uid": 378040,
+      "toxic_score": 0.9279773831367493,
+      "comment_text": "Bring in killers and create programs to fight them after they get 10K a month from Trudeau and then hit our streets and mobilize 1000's of jobless muslim youth......\n\nYou all are getting this..\n\n right? You aren't that stupid - it's impossible"
+    },
+    {
+      "uid": 66217,
+      "toxic_score": 0.9627504348754883,
+      "comment_text": "What a horrible disgusting comment. You're a DT troll. Cynicism is the lowest of the low."
+    },
+    {
+      "uid": 162805,
+      "toxic_score": 0.830958366394043,
+      "comment_text": "Sick abstard!  Have fun grabbing your ankles in prison.  Not to mention the numerous recurring beatings you'll be getting from your fellow inmates.  Other inmates have sons, daughters, nephews, nieces, etc.  They hear the news reports, heck, some of them may have actually seen the initial news coverage and hoped that Peter Boy would be found safe.  \n\nHope you get what you have coming!"
+    },
+    {
+      "uid": 291089,
+      "toxic_score": 0.7708483338356018,
+      "comment_text": "I see all the wannabe bible scholars are on this one like maggots on poop."
+    },
+    {
+      "uid": 6013,
+      "toxic_score": 0.9246230125427246,
+      "comment_text": "the left are now digging up graves.\nforget White Supremacists normal citizens will soon be waging war on you crazies."
+    },
+    {
+      "uid": 332028,
+      "toxic_score": 0.8443050384521484,
+      "comment_text": "Guns don't kill people,\nPeople kill people ...\nSo let's not give guns,\nTo people who kill people."
+    },
+    {
+      "uid": 413697,
+      "toxic_score": 0.5454385876655579,
+      "comment_text": "A slap in the face. A punch in the gut. A kick in the groin. An insult to the soul. In other words, abuse: what the Church does so well, relentlessly, in so many tiresome ways."
+    },
+    {
+      "uid": 374106,
+      "toxic_score": 0.8190988898277283,
+      "comment_text": "Camaraderie? Where in the world did you get that? Utterly oblivious to how much damage phrases like that can do to boys, homosexual AND heterosexual."
+    },
+    {
+      "uid": 80623,
+      "toxic_score": 0.8683467507362366,
+      "comment_text": "Unconscionable! How can anyone continue to support this sad sick travesty of a man? Shame on you Paul Jenkins"
+    },
+    {
+      "uid": 6390,
+      "toxic_score": 0.5522116422653198,
+      "comment_text": "the Canadian police officers that raped should be put in jail for at least 25 years instead of Canadian tax payers paying for their pardons."
+    },
+    {
+      "uid": 280737,
+      "toxic_score": 0.5508765578269958,
+      "comment_text": "I would suggest to your sorry self that it is the lazy worthless liberal art deg people that are the majority. They owe tons on loans and live in mommies basement. Hand outs are us fits your Hillary and sanders offering."
+    },
+    {
+      "uid": 358202,
+      "toxic_score": 0.6179766654968262,
+      "comment_text": "Do you think any of these fools cares 1 whit about anything except themselves?  Or vote party lines?  I love the claims of Trump being a narcissist.  Like Obama, Clinton, etc. aren't narcissists?"
+    },
+    {
+      "uid": 14477,
+      "toxic_score": 0.700388491153717,
+      "comment_text": "his charity is all about PR, legacy and vanity.  just like any other royal anywhere.  Muslim royals are among the worst of all.  Thousands of children die every day in their countries, while they galavant and feed their egos. \nKarim Khali Allah's family gets is power from having bowed to the british occupier in the 1870's.  True charity is ANONYMOUS.  These buffoons are fame-seeking narcissistic elitists."
+    },
+    {
+      "uid": 61710,
+      "toxic_score": 0.6462156772613525,
+      "comment_text": "What role are you talking about? what role did a Native Hawaiian take to depict someone, a 'caucasian' like Kanahele. Your dislike of Native Hawaiians are so blatant that it is disturbing. I don't like your post, it's stupid."
+    },
+    {
+      "uid": 420125,
+      "toxic_score": 0.7784033417701721,
+      "comment_text": "100 years from now they'll view the way we handled this form of mental illness and laugh.  Water is wet, snow is cold, and you are the sex you were born with.  If a man identifies with a chicken and is clucking in his front yard we'll put him in the crazy house, but if he thinks he is a women then he should get a trophy for being brave."
+    },
+    {
+      "uid": 34990,
+      "toxic_score": 0.6060253977775574,
+      "comment_text": "You are a sad excuse warbirds.... Since my family has been in Canad far longer than yours I would like to suggest you leave....we prefer good and kind people and you simply don't fit.  \n\nIgnore him Abel, in Canada we have something akin to ISIS and they are found on these boards as the far right looney brigade.  Just like ISIS, they are low effort thinkers and to be ignored or if you are a bit of jerk like me, we make fun of them."
+    },
+    {
+      "uid": 228134,
+      "toxic_score": 0.8595885038375854,
+      "comment_text": "Man those uniforms are UGLY!"
+    },
+    {
+      "uid": 8453,
+      "toxic_score": 0.8142626881599426,
+      "comment_text": "radicalized christian terrorists"
+    },
+    {
+      "uid": 421539,
+      "toxic_score": 0.8804147839546204,
+      "comment_text": "....if only they could, but why would they when welfare (aka dumb canuck christians paying their $$!)"
+    },
+    {
+      "uid": 20292,
+      "toxic_score": 0.6689581274986267,
+      "comment_text": "Yup, very Presidential, getting himself involved in childs play...sheesh f . ck! There is going to be a kindergarten \"man\" in the White House."
+    },
+    {
+      "uid": 235980,
+      "toxic_score": 0.5457053780555725,
+      "comment_text": "Last patriot - yes it DOES matter.  The black shooter said he wanted to shoot some white cops. Obama's outrage is missing here"
+    },
+    {
+      "uid": 247842,
+      "toxic_score": 0.7805199027061462,
+      "comment_text": "It's not practical that we use less water... We've got 1000 families moving down here a month, which brings with it the need for more construction, more water... more! This city cannot afford to cut water, it must fucking expand it's water supply. And if there are too many dimwits in office, then stand aside for those that can do!  A state of emergency must be declared for the Western Cape, land must be appropriated next to the ocean and desalination plants must be built.   Hope, and water cutting, is not an option or a strategy.  You need to act, you need to do... You need to start building!!!"
+    },
+    {
+      "uid": 427356,
+      "toxic_score": 0.9631932973861694,
+      "comment_text": "\"You throw like a girl\"  does not equal \"You're a f**g\"."
+    },
+    {
+      "uid": 377536,
+      "toxic_score": 0.8475106358528137,
+      "comment_text": "Bull!  Extreme vetting would not work. You are bordering on the ridiculous. And you are very easily confused if I thought the TRO would require the government to protect Elshikh from being harmed.  John you are making things up. Are you applying for a job at MSNBC? The order was to stop entry to establish a better vetting policy.  Even his campaign statement was to stop immigration until extreme vetting was established.  Only the liberals it was a total ban.  But like you they leave out the part about vetting and make up that is is a permanent ban. I guess expecting truthfulness from the left is a waste of time.  How do you like Donna Brazile finally coming clean? That poor persecuted lying woman."
+    },
+    {
+      "uid": 237257,
+      "toxic_score": 0.7052234411239624,
+      "comment_text": "LOL - a douche bag in Hottubjoe's face...great image"
+    },
+    {
+      "uid": 101364,
+      "toxic_score": 0.7288296222686768,
+      "comment_text": "They were all drinking alcohol and smoking marijuana ILLEGALLY.  Sheesh you're as clueless as the perps."
+    },
+    {
+      "uid": 32365,
+      "toxic_score": 0.9123700857162476,
+      "comment_text": "You cant take a whore off the streets and put her in a kitchen.  Its a cliche yhat goes something like that. Those pictures will forever shadow Melanie Trump.  Imagine your daughter wanting to grow up like Melania?"
+    },
+    {
+      "uid": 33292,
+      "toxic_score": 0.9650427103042603,
+      "comment_text": "You aren't all for protecting women and girls.. a few months ago you were whining about your Alaskan Airlines flight being delayed because a 16-year old girl was assaulted by a drunk man next to her on that same flight. All you cared about was your flight being delayed. You didn't give a damn about her. But here you are pretending to champion women and girls. You're a self-serving bastard protecting bigots in the name of safety. Take a hike!"
+    },
+    {
+      "uid": 117991,
+      "toxic_score": 0.7906655073165894,
+      "comment_text": "The old goat is a plagiarist."
+    },
+    {
+      "uid": 172423,
+      "toxic_score": 0.5860772728919983,
+      "comment_text": "Retired after 26 years, get a life or I will classify your personality disorder along with the sarge (is that all you got, really)."
+    },
+    {
+      "uid": 382153,
+      "toxic_score": 0.9919797778129578,
+      "comment_text": "Before you bitch about potential government handouts to \"lefties\" who often advocate environmental responsiblitly - and other \"lefty\" objectives, let's stop giving Israel billions of dollares every year in handouts, and take care of our own citizens - and a healthy clean environment."
+    },
+    {
+      "uid": 210894,
+      "toxic_score": 0.5012421011924744,
+      "comment_text": "No he was not following policy per multiple reports and even if he was the policy was blatantly unconstitutional.   The officer was flat wrong and stupidly wrong too."
+    },
+    {
+      "uid": 137653,
+      "toxic_score": 0.7116219997406006,
+      "comment_text": "That's a totally idiotic comment. Kesey was one of the top American novelists of the 20th century.  Everyone knows this, except, apparently, the parochial philistines of Eugene, OR."
+    },
+    {
+      "uid": 209957,
+      "toxic_score": 0.7975618839263916,
+      "comment_text": "No one is going to defend these guys. They're garbage, and will rightfully rot in prison. \n\nYou'll notice when cops shoot a white guy, thousands of white people don't march in his defense?"
+    },
+    {
+      "uid": 41563,
+      "toxic_score": 0.6527991890907288,
+      "comment_text": "Yeah, no \"dude\" ever put a lo-jack on a woman's car, followed her, harassed her, stalked her, or killed her. Ever! What \"dude\" would think of that?!? /s"
+    },
+    {
+      "uid": 33575,
+      "toxic_score": 0.9877126216888428,
+      "comment_text": "You are such an idiot."
+    },
+    {
+      "uid": 1022,
+      "toxic_score": 0.8350473642349243,
+      "comment_text": "“I did not realize they would produce so little energy.\"\n\nBecause I did not educate myself on what the f*ck I was spending my constituent's money on."
+    },
+    {
+      "uid": 187422,
+      "toxic_score": 0.9385737180709839,
+      "comment_text": "Parliament of whores."
+    },
+    {
+      "uid": 48086,
+      "toxic_score": 0.9063843488693237,
+      "comment_text": "Will we let non-whites dress up as whites?  How about non-whites as other versions of non-whites?  Or are we all slotted into ghettos now?\n\nIt’s amazing how not a week goes by without some educators proving that they are the stupidest people on the planet."
+    },
+    {
+      "uid": 378207,
+      "toxic_score": 0.0008169646025635302,
+      "comment_text": "Breitbart? Thanks for the laugh."
+    },
+    {
+      "uid": 400853,
+      "toxic_score": 0.12894228100776672,
+      "comment_text": "Anarchists aren't \"unwelcomed wanker\" tagalongs.  Anarchists have always been sought-after/welcomed Allies of Leftist Movements."
+    },
+    {
+      "uid": 343178,
+      "toxic_score": 0.13187351822853088,
+      "comment_text": "Fortunately civil disobedience is a major force in American history.  It is what makes America Free.\n\nYour first statement just shows ignorance.  How can you say tossing minorities into jail far more often than whites is good?  A result of bad laws."
+    },
+    {
+      "uid": 350742,
+      "toxic_score": 0.24094322323799133,
+      "comment_text": "Every woman should be free to make her own decisions about her own body. If you are not the woman in question, then it's none of your business."
+    },
+    {
+      "uid": 115258,
+      "toxic_score": 0.45204558968544006,
+      "comment_text": "The problem with populism is largely its leaders who are shallow, dishonest, corrupt snake oil opportunists who manipulate their base but fail to deliver. Rob Ford was a populist. Trump is a populist. Berlusconi is a populist, Rodrigo Duterte (Philippines) is a populist. Populism is the bastion of liars."
+    },
+    {
+      "uid": 88633,
+      "toxic_score": 0.030417338013648987,
+      "comment_text": "Too bad you do not know what service the Canadian system does not cover when you try to imply Canadians come to the US for basic treatments.  Even the best plans in the US all have limits on what they will pay for.  elective or cosmetic surgery being one of the most common services plans do not pay for."
+    },
+    {
+      "uid": 110648,
+      "toxic_score": 0.006492866203188896,
+      "comment_text": "The will of the people who are alive now carries more weight than the will of the people who wrote some set \"fundamental principles\" 40, or 400 years ago. Your argument makes no sense, what about the constitution of the Native Americans that said their land was tribal, sovereign and passed down over generations? What about a constitution that stipulates you serve as slave, or have your home seized? All good?"
+    },
+    {
+      "uid": 299590,
+      "toxic_score": 0.0012216254835948348,
+      "comment_text": "I hadn't commented here very much, and just recently started up again.  I must say I already simply click the green box three times and move on.   I don't want to read the article or wonder what comments came before that might explain the comment I'm supposed to be judging, nor do I want to judge people's comments anyway.  So I can't see how this can really be telling you anything.  I suspect there are others besides me doing this.  I am glad you aren't connecting comments to Facebook though, or I'd be out of here."
+    },
+    {
+      "uid": 207199,
+      "toxic_score": 0.0017799354391172528,
+      "comment_text": "No, they contradict as well. Both (well, all three) are projections in the sense of 'God', hence God's changing demeanor. Christianity was a reaction to the hypocritical rule-crazy Judaism, and sums 'The Law' up into the 'Golden Rule'; whereas Islam, clearly created by a con artist who mooched off a rich widow and hung out in a cave all day, it isn't simply a change in demeanor, but it doubles down on Judaisms folly while somehow not grasping Christianity's consolidation of it, and almost everything Mohammed does goes against all that was established, and then he just says, \"Oh, wait, Allah said its ok\" (a difference between the Judeo-Christian and Islam God is that in the prior he tends to come forth with a challenge, whereas Islam he comes after the action. Even Ayesha recognized his con when she said \"Allah moves hastily to please you\""
+    },
+    {
+      "uid": 212827,
+      "toxic_score": 0.0009069704683497548,
+      "comment_text": "Newsflash Mr Albertson: It's not 1898, when whaling by white men was decimating whale populations.  It's 2017.  And, theoretically, current federal laws concerning the harvesting of marine mammals apply to ALL Americans.  So if \"400 white guys from Anchorage\" illegal harvested a gray whale, then they all would be punished by the federal government.  So too must these Bush residents be punished for illegally harvesting a gray whale.  The video can be a starting point in identifying people that need to be charged for this crime.  Lawlessness in Alaska is not acceptable."
+    },
+    {
+      "uid": 196610,
+      "toxic_score": 0.4262417256832123,
+      "comment_text": "Oh goody, Germany and France as well as Canada will get another few million Muslims refugees to take care of.    Let's all put on sack cloth and ashes to atone for our lack of compassion."
+    },
+    {
+      "uid": 167933,
+      "toxic_score": 0.006996964570134878,
+      "comment_text": "Says the guy who regularly defends Islam, eh?"
+    },
+    {
+      "uid": 282352,
+      "toxic_score": 0.0006213408778421581,
+      "comment_text": "I wonder if the CRA would like to now investigate the Liberal party of Ontario. No question there is considerable criminal activity to find within those ranks."
+    },
+    {
+      "uid": 161463,
+      "toxic_score": 0.0008046685834415257,
+      "comment_text": "Sister Sally Butler:  \"This is my church. If they don't like it, they should leave. I'm not going to leave just because of the hierarchy,\" Butler says. \"But if I stay, I have to try to clean house.\"\n\nAmen and amen.  \n\nSister Butler's story is a good opening for a serious discussion of \"where do we go from here\" on the continuing scandal of child sex abuse in the Roman Catholic Church.   We need lay involvement and bishop accountability to the laity since it is obvious that they can only act in the self interest of their own group, confusing that with acting in the self interest of all of us.  God is not inside the Church, but outside it, in the World.  \n\nI appreciate NCR having special review of comments on this series.  Unfortunately, yes, it is needed."
+    },
+    {
+      "uid": 372274,
+      "toxic_score": 0.05170108750462532,
+      "comment_text": "Capitalism is a great tool; it's a horribe ideology. Like any tool it needs to be used wisely and with control. It shoud not be allowed to run rampant. You don't start up a nuclear reactor and expect it to control itself.\n\nThe trouble with capitalism is that we have allowed it to become synonimous with democracy. It is not. Capitalism needs to be under the control of the people, not vice versa. \n\nFor an interesting bit of research you might want to look up market socialism. If the word socialism scares you, put on your big boy pants and give it a look. It's an interesting idea that borrows the concept of competition from capitalism and applies it to socialism. Would it work? Dunno. But it shows there are other ways of seeing in economics. Instead of either/or, we might need to consider some kind of hybrid."
+    },
+    {
+      "uid": 388404,
+      "toxic_score": 0.0016951527213677764,
+      "comment_text": "As for Obamacare, it was based on Romneycare and before that, one by the Heritage Foundation, a conservative think tank. Obama thought that using Republican ideas would bring them aboard, but, no, they were determined to make him a one-term president right from the get go. They just wanted to continue Bush's policies of giving more tax cuts for the rich and to pay for Bush's two wars off budget, i.e., on credit card.\n\nDodd-Frank was passed in response to Wall Street's irresponsible, greed-driven behaviors that brought about the Great Recession. Don't tell him that you approve of the behaviors and want to bring them back by repealing Dodd-Frank?\n\nForeign policy? The current mess in the Middle East is entirely due to Bush's bringing down Saddam Hussien, leaving a vacuum that enabled Islamic extremists to take over. If we had left Saddam alone but continued the no-fly zone, the mess would not have happened, but no, Bush Jr wanted revenge for the attempted assassination of his daddy."
+    },
+    {
+      "uid": 289818,
+      "toxic_score": 0.0011906238505616784,
+      "comment_text": "I suppose any regulation or law is open to abuse, just look at how Zuma runs parliament.\n\nHowever, in most cases forfeiture / seizure / asset preservation based on probable cause and balance of probabilities serves to protect society against the kinds of people that wil tie up court cases for years and even decades, because they can, and use that time to make the proceeds disappear via pond scum bankers and lawyers.   Again Zuma serves as an example of this.\n\nIn the interest of balanced reporting, should DM not perhaps also have included examples of where asset forfeiture has absolutely had the desired effects?"
+    },
+    {
+      "uid": 210793,
+      "toxic_score": 0.3021721839904785,
+      "comment_text": "No it hasn't, self_r, turn off Fox News and do some research. However, if you make it really, really hard for people to find out if they are eligible and when and how to sign up, it will fail. People will be sicker and die sooner. And I bet you call yourself a Christian, am I right?"
+    },
+    {
+      "uid": 100732,
+      "toxic_score": 0.0009047549101524055,
+      "comment_text": "Think it had anything to do with the initiative to apprehend criminal elements by the immigration agency ? Abide by rules or not get federal funding.\n\nThis article fails to mention immigration which is the driving force."
+    },
+    {
+      "uid": 114762,
+      "toxic_score": 0.0033057339023798704,
+      "comment_text": "The quotes below illustrate the common response from churchmen who want to protect themselves from damage from people who have been severely damaged by clergy who raped them and the churches horrid response. This church and it clerics should repent and repair the damage.  This does not even sound like a church with a main objective of being pastoral to it's flock.  This church invented reconciliation and teaches the steps yet refuses to follow them if the results could cause harm to itself.  \n\n.........................\"What would be crucial to be determined ahead of time is confidentiality. For example, would anything the bishops heard or said be grounds for legal claims and issues?\".......................Anything the clergy does will be suspect. So, we hire lawyers to keep ourselves safe and it all winds up being tried in courts. But has anything really been reconciled by this?................................Some brave bishops need to participate in this process\"..................."
+    },
+    {
+      "uid": 301714,
+      "toxic_score": 0.0006641745567321777,
+      "comment_text": "I feel the same way - and intend to vote accordingly.  \nNot voting for Trump.  Not voting for Clinton."
+    },
+    {
+      "uid": 263246,
+      "toxic_score": 0.000740012270398438,
+      "comment_text": "In some of his personal behaviour Johnson did have problems, but in his legislative deal making he was unsurpassed. Your point about Vietnam is excellent. Documentaries suggest Johnson felt really hung with it. There's a lot of blame to go around on Vietnam including Generals who incompetently didn't realize what they were dealing with and who gave dreadful advice and false hope. The nonsense of the domino theory was the big motivator. Johnson could have pulled the plug on it but he surely wasn't getting good advice. I think it was a great tragedy it finished him as President, and a tragedy in soooo many other ways."
+    },
+    {
+      "uid": 161435,
+      "toxic_score": 0.0007619127864018083,
+      "comment_text": "Sit for the anthem, sit for the game. Haven't watched a game yet and won't until the owners/coaches developed some backbone."
+    },
+    {
+      "uid": 130854,
+      "toxic_score": 0.0012014048406854272,
+      "comment_text": "The Muslims of Mindanao have a reputation in the Philipines as smart and fierce fighters. The Moros fought off the Spanish, Japanese, and the Phillipines over almost a thousand years. The spread of ISIS to the Phillipines and the formation of a branch of the Caliphate there along with ISIS training camps is a danger to Southeast Asia. Rooting out ISIS from Mindanao will be almost impossible for Duarte-- he is not the first Philippine president to be challenged by Muslim uprisings or inter Islamic conflicts-- this will be a test for him. There are already signs of mlitancy in the Muslim populations of nearby Sabah, Malaysia, and Indonesia  (although some militants in these areas prefer their own militant groups over ISIS)."
+    },
+    {
+      "uid": 314078,
+      "toxic_score": 0.001809765468351543,
+      "comment_text": "I agree that more taxes is not the answer. What does help cure opioid addiction and prevent deaths is marijuana.\n\nOpioid Deaths Plummeting in States with Legal Weed\nmonetarywatch.com/2017/03/opioid-deaths-plummeting-states-legal-weed/\n\nI had two major surgeries.  I left the hospital with lots of opioid prescriptions but did not fill them.  \nIbuprofin and marijuana was all I needed for the pain and to deal with healing/complications."
+    },
+    {
+      "uid": 71856,
+      "toxic_score": 0.023061787709593773,
+      "comment_text": "Weird way to put it: \"Trump...sending Germany’s Angela Merkel off to cry in her beer.\" \nUm, Merkel raised a glass with fellow statesman and fellow credentialed experts and fellow enlightened citizens, laughed, rolled her eyes, shook her head, and went soberly about the business of being a laudable, capable leader in charge of an economic powerhouse and, partially, of wherever Europe goes next.  While Trump's clown show rolls on into ignominy, a mere and vulgar punchline in world events, gone soon and soon the be forgotten after that."
+    },
+    {
+      "uid": 361332,
+      "toxic_score": 0.03780549764633179,
+      "comment_text": "Destroying the earth for corrupt greed is evil. Fundamendalists claim that the planet is here to consume, rather than protect. It is a perverse misuse of their Bible, and a perverse misinterpretation of that book. \nWhether one regards that book as just a book, or some divine work, it says to take care of the planet, and each other. The complete misinterpretation of Revelations is evil, and fueling the belief that it is o.k. to poison others and destroy nature for profit and consumer gluttony, and bring about nuclear annhilation apocalypse in self-fulfilling (false) 'prophecy'. Evil is alive in organized religion, and Satan, Inc. says, \"drill, baby, drill!\". \n#brian"
+    },
+    {
+      "uid": 433821,
+      "toxic_score": 0.210512176156044,
+      "comment_text": "\"People, including children will die\" Earth to Paul, John Hickenlooper, and all the rest who think a health care bill is going to kill 100 of thousands. People and children have died under OBAMAcare. Sorry to be the one to have to break that news to all of you, but someone had to do it. I'm going going to guess that more then 100,000 have died since Obama signed this fix to what was once was a great health care insurance system.\n\nThis is much the same logic or game being play with climate change. Only People are going to die with climate change, it has effected children yet. If we save only one life, won't it be worth it."
+    },
+    {
+      "uid": 160103,
+      "toxic_score": 0.30618783831596375,
+      "comment_text": "So again no facts. Just a statement with no facts to back it up.\n\nI like the Democrats on the end there. Apparently those that defend the south and can remember the civil war do not remember the Democratic purge of racists from the ranks in the late 60s and the use of Nixon and the Republicans and the Southern Strategy to pull those racists into the Republican side. Or maybe you missed the President of the USA excusing racist behavior because apparently, much to my surprise, he thinks that some nazis are very nice people.\n\nEven Robert E Lee and Jefferson Davis didn't want statues and felt that the south should just get over it and store that crap in a museum. The Jim Crow just keeps on cawing, showing you folks for your true colors."
+    },
+    {
+      "uid": 107095,
+      "toxic_score": 0.16253644227981567,
+      "comment_text": "There is mentally ill or evil that killed under various presidents over the years.  \n ---\nRichard Nixon 1970 / National Chicano moratorium\n\nJimmy Carter 1978 / The Peoples Temple @ Jonestown\n\nGeorge W. Bush / 2006 al Qaida:  University of North Carolina (UNC) \n\nBarack Obama  / 2016 Black Lives Matter (BLM)"
+    },
+    {
+      "uid": 316408,
+      "toxic_score": 0.19278176128864288,
+      "comment_text": "How many young American boys died to give her that right."
+    },
+    {
+      "uid": 68262,
+      "toxic_score": 0.013872216455638409,
+      "comment_text": "Well, that is actually not true at all.\n\nTake the Anglican Church, it has it's share of problems but it has ample priests.  Male & Female, single & married.  We don't have priests - this is not a coincidence.  \n\nSexism has been proven (so not an opinion) to cause global poverty, division, violence, rape, & child abuse (which explains why many of the children, abused by priests, were those of women who were vulnerable due to becoming recently widowed, or divorced, or suffering mental illness.  These priests general lack of respect for women rendered them unconcerned to use impaired women as tools to get at their children.)  \n\nCelibacy does not cause pedophilia but a male exclusive priesthood attracts such men.\n\nMany young adults here in the U.S. & Europe site our misogynistic treatment of women & refusal to ordain them equally to men as a main reason for leaving Catholicism.\n\nI did not state sexism was our only problem but it is at the root of most of our problems in Ireland & globally."
+    },
+    {
+      "uid": 242416,
+      "toxic_score": 0.0007546138949692249,
+      "comment_text": "Judeo-Christian or Catholic?\n\nI would suggest that the Anglican Church worldwide is doing, and has been doing, this very thing. Its experience is sobering, and shows how entrenched are the two opposing sides (only way to describe them) and how long it takes to achieve anything resembling a dialogue. It also shows what it might look like if the bishops listened and investigated openly, and if LGBT people were permitted the kind of massive witnessing that has occurred in the Anglican communion, without fear of penalty or exclusion. \n\nTo commence the dialogue, the Church would have to stop firing and threatening people because such actions underscore that dialogue is off the table. But I doubt it will set down this club. This is why all institutions will reform themselves ahead of the Catholic Church and even then, it won't take any notice."
+    },
+    {
+      "uid": 300031,
+      "toxic_score": 0.01044016145169735,
+      "comment_text": "I guess we don't care about the millions of North Korean lives then?"
+    },
+    {
+      "uid": 162091,
+      "toxic_score": 0.0005802330560982227,
+      "comment_text": "Since it's being litigated, it will be seen if the \"excuses\" hold water.  You have speculated that they are breaking the law.  Let us see if the courts agree.\n\nWhile I'm not an attorney (and thus, not asserting myself as an authority), a brief search on the history of this situation would show that the plaintiffs have a great challenge ahead of them given how such exemptions have been interpreted by Congress and the courts, not to mention that recent such litigation vs Catholic organizations has resulted in losses for the plaintiffs."
+    },
+    {
+      "uid": 413440,
+      "toxic_score": 0.0009232158772647381,
+      "comment_text": "A too-common obstacle to personal authenticity is that we tend to wall ourselves in with out-of-touch convictions that fail the authenticity test - we close ourselves off from '...alternative reality...' (AR).\nSo, how do we keep open to AR? by the process of consciousness, which is 'trinitarian': word/light/love; communication/consciousness/conscience; Faith/Hope/Love.\nJesus' communication is truth-focused; consciousness is responsive to truth-focus; conscience obligates response to truth-consciousness - what is personal, in The Times, in the moment. Divine Word personally challenges, ever, in the moment, in The Times.\nAs a first year novice with the SVD, (Society of the Divine Word, 1951), i learned a prayer that continues ever with me, \"Oh Most Holy Trinity, i believe, i adore, i love and i thank Thee, for those who refuse to believe, to adore, to love and to thank Thee.\"\nIt works for me; maybe it can for you. It focuses my reflection, in the moment, in ever-changing Times\nBless you."
+    },
+    {
+      "uid": 320997,
+      "toxic_score": 0.07008638978004456,
+      "comment_text": "Hitler lied with ease too. He took 6 million innocent lives. I'll make whatever comment I wish to make. And tried and failed to create a pure white race, the Ayran Nation."
+    },
+    {
+      "uid": 363559,
+      "toxic_score": 0.011936850845813751,
+      "comment_text": "Daniel Donkel will love my Fluidyne Engine, and so will nearly every independent thinker/stinker in the world.\n\nIt's better than the Janicki Omniprocessor...\ngoog:  janicki omniprocessor gates\n\nIt's based on 100yr old tech, but rebooted with modern whizzbang. It's easy to build in it's simple form, and can be mass produced cheaply. It's like a toilet with a sparkplug. It's truly multi-fuel, and a barge mounted system can easily achieve 20megawatts of power. It's a sewage treatment plant that can gobble any type of wet soggy carbon you throw at it, and when operated with Livengood Limewater it's ZERO-CO2 while making Portland Cement as byproduct. It can cleanup the mercury at RedDevil on the Kusko while supplying all the power to DonlinCreek, with no gasline needed. It can support and power a pulp-mill in Ketchikan with zero-pollution when all dialed in....  Works worldwide and will topple mega-monopolies on their ear.\nEvery farmer will be FREE at last  ;-)"
+    },
+    {
+      "uid": 299440,
+      "toxic_score": 0.032941099256277084,
+      "comment_text": "I hate to tell you this but ALL mainstream Christian churches, including The RCC, are losing members.  Hand over fist.  The only two countries where is it gaining members is Africa and South America, in that order.  Also remember that lots of people call themselves Catholic, but do not participate in The RCC in any way.  Also remember that the number of atheists, agnostics and simply 'unchurched' are growing at a pretty good pace.  (Perhaps a surprise to you, the vast majority of atheists, agnostics and 'unchurched' are not immoral.)  Considering that an estimated 10% of the RC priests are homosexual (and most are celibate) and that around 10% are/have been pedophiles, church affiliation or no church affiliation does not have a lot to do with sinning and being virtuous."
+    },
+    {
+      "uid": 147452,
+      "toxic_score": 0.4151453375816345,
+      "comment_text": "Such a bitter, little, uneducated man you are.  I fear you don't know how to type a memo."
+    },
+    {
+      "uid": 185935,
+      "toxic_score": 0.008825894445180893,
+      "comment_text": "People like this are going to push the PTSD service dog envelop as far as they can go.  If one's so-called PTSD is that advanced, they'd better stay home.  As a matter of fact, PTSD is treatable and isn't considered a disease.  If anything PTSD is short-term and treatable with talk therapy and taking care of one's body."
+    },
+    {
+      "uid": 202923,
+      "toxic_score": 0.024895528331398964,
+      "comment_text": "Not sure what point you are making other than regurgitating someone's talking points. Do drones kill people 'deader' than cruise missiles? Do drones cause more pain than manned aircraft bombings? Are tanks and guns the 'humane way' to kill people in your mind. That is literally crazy thinking. \n\nSo, if you want to talk about what Obama did or didn't do, how about compare the total number of civilian deaths under his watch vs. his predecessor? Hmmm? Or maybe count the number of wars he started for no reason compared to the last 2 GOP presidents.\n\nObama was a far, far, far, far, FAR more peaceful POTUS than George W Bush. It isn't close. Also more peaceful than Bush Sr. Again, not close. Our country, and the world are better off with virtually ANY Democrat in the oval office than we are with any of the prominent Republicans who have run for the office recently and made it into the top 3 or 4 during the nomination process... The Republican party are war-mongers."
+    },
+    {
+      "uid": 283906,
+      "toxic_score": 0.0006338443490676582,
+      "comment_text": "I was sad  not to see the Stanwood/Meadowdale 3C stats in Friday's paper, as it went 8 innings. Meadowdale has 2 freshmen on that varsity team, one of which is my grandson, so I am always anxious to see the report.\nThanks for mostly great reporting.\nMary Hetrick, a loving grandmother."
+    },
+    {
+      "uid": 15411,
+      "toxic_score": 0.05524900183081627,
+      "comment_text": "garycrum Oct 25 - \"Every poll has Clinton winning very easily...even in states which have GOP strongholds. Such polling shows just how awful a candidate Donald Trump is. Actually, the GOP \"rigged\" the election for a Clinton victory by nominating Trump as their candidate. He's demonstrably the worst candidate in US Presidential election history. It will take the Republican Party years to recover from the fiasco of his candidacy. \n\nGBA (formerly Latinos for Trump) (should have been Trolls for Trump) knows this. He's just trying to get in a few last minute jabs. BTW: GBA, let's each put of a $100 (or more if you like)...you take Trump, I'll take Hillary.....as you often hear \"put your money where your mouth is.\"\"\n\nAHAHAHAHAHAHAHAAHAHA"
+    },
+    {
+      "uid": 356792,
+      "toxic_score": 0.023840706795454025,
+      "comment_text": "Don't be over-swayed by what's \"on the daily news day after day\", especially what counts as news here at NCR.\n\nTo answer your question:  Not that many.  I probably have been to Mass 50 times with my bishop, small Masses and large ones.    And he's quite strong and orthodox and young, and he's never once mentioned sex other than indirectly by saying \"husbands love your wives as if Jesus slid over a little bit on the Cross for you...give them your all, happily.\"\n\nGay marriage is an impossibility in the eyes of the Church.  It's incapable of approaching a perfect union, from the start.   It's metaphysically and physically in-complementary.  It's not good for either person and that's why the USCCB took a stand.    They are more concerned abou the true good of participants in homosexual couplings than are the participants themselves and their advocates."
+    },
+    {
+      "uid": 406928,
+      "toxic_score": 0.000919101876206696,
+      "comment_text": "Agreed.   I don't believe that either of my now-young-adult, white children has experienced any \"privilege\" whatsoever relative to their many non-white friends and neighbours.    In their environment, it's unusual and considered distasteful to pay attention to anyone's race or ethnicity, unless there's some particular reason for doing so (for example, to acknowledge a classmate's first nation heritage).  I think this kind of lecture would be counterproductive and, here in Vancouver, at least, would only serve to draw unnecessary attention to culturally constructed distinctions that aren't important in youth culture nowadays.  Maybe it's different in Toronto."
+    },
+    {
+      "uid": 79672,
+      "toxic_score": 0.0372321754693985,
+      "comment_text": "Unless the person is killed by a cop."
+    },
+    {
+      "uid": 213242,
+      "toxic_score": 0.003656175686046481,
+      "comment_text": "Never could figure out the unhealthy infatuation some have with a Roman form of  public execution meant to terrorize the populace into submission.  Maybe Pete could look into the English practice of  drawing and quartering to find further solace."
+    },
+    {
+      "uid": 49565,
+      "toxic_score": 0.0013988910941407084,
+      "comment_text": "Why only Clinton? Trump is older than she is. Personally I think he may be certifiable!!"
+    },
+    {
+      "uid": 257295,
+      "toxic_score": 0.0006404226878657937,
+      "comment_text": "It appears to take more court cases to make the law clear to doctors. Thank goodness this brave woman fought for and wonr her right to MAID. Other patients will benefit from her courageous stand."
+    },
+    {
+      "uid": 140434,
+      "toxic_score": 0.02440458908677101,
+      "comment_text": "That Chinese restaurant on N. Lights made it into Doggy Chop Suey..."
+    },
+    {
+      "uid": 416045,
+      "toxic_score": 0.00150967831723392,
+      "comment_text": "A dedicated Catholic is usually referred to in print as \"devout\", but I've noticed that Sikhs are often described as \"proud\".  Of their religion. It can be a turn-off."
+    },
+    {
+      "uid": 172183,
+      "toxic_score": 0.03328937292098999,
+      "comment_text": "Richard Roskell, Muslim parents generally speaking have concerns about morality such as\n\nhomosexuality\ngay marriage\npre-marital sex\neven sex education\n\nmodesty as in covering of hair, clothing, dating between opposite sex etc.\n\ntheir moral standards may clash with those of the school board (more secular, more permissive, more lax)"
+    },
+    {
+      "uid": 105501,
+      "toxic_score": 0.00065418059239164,
+      "comment_text": "There was certainly implicit language about increased safety for drivers. \n\nThat's pretty clearly a misstatment by her, though technically it's also accurate."
+    },
+    {
+      "uid": 423327,
+      "toxic_score": 0.0009423888986930251,
+      "comment_text": "(Part two of two)  Bishops ought to listen.  “A bishop must be . . . able to teach” (1 Timothy 3:2), that is, able to persuade rather than bludgeon into submission.  Again, bishops need to get their own way through honesty, even with the power of their office.  “I will persevere in the way of integrity” (Psalm 101:2), despite countervailing political forces, such as those associated with the sexual coverups.  “Young man, I tell you, arise” (Luke 7:14), that means both homogeneity (all alive) and heterogeneity (both the quick and the dead) are both alright.  Liturgy of the Word, Reading 444, Tuesday of the Twenty-Fourth Week in Ordinary Time I."
+    },
+    {
+      "uid": 53287,
+      "toxic_score": 0.0015460579888895154,
+      "comment_text": "Who is going to attend these \"gardens\"?  Who is going to pay the gardeners?  Xcel rebates?  Why should rate payers statewide be on the hook for another Denver folly?  Denver rebates?  Why should the hard working, already high rent paying citizens of the city, be forced to pay for another Denver folly?  Denver is as Denver does."
+    },
+    {
+      "uid": 141706,
+      "toxic_score": 0.0014736296143382788,
+      "comment_text": "Thanks Shannyn. We appreciate this column. Unfortunately, the money changers appear to be in charge in Juneau. \nI am with Jesus when it comes to taking care of the poor. \nVic Fischer"
+    },
+    {
+      "uid": 87660,
+      "toxic_score": 0.07537278532981873,
+      "comment_text": "Transgenderism is an arbitrary sex change, a lifestyle enabled by modern medicine."
+    },
+    {
+      "uid": 267289,
+      "toxic_score": 0.016553856432437897,
+      "comment_text": "If you have collision insurance coverage, it may cover it and your insurer can go against the \"responsible\" party.  Seems to be public information who that party is.  Or, you can bring a Small Claims lawsuit directly against this \"mother\" for her vindictive ignorance.  Alaska Statutes 22.15.040 covers cases up to $10,000.  Filing fee is less than $100, and is added to the amount of the case.  Save and print copies of these news stories.  There is also a potential case against mommy's boss, Dennis Johnson, for publicly publishing his opinion as fact, without any evidence, and later proven to be false, a form of slander and libel.  Maybe the crowd of enthusiasts can do a \"fundme\" to pay the Court judgment.  This is not legal advice, and is only provided as a personal comment on the news site.  In anticipation of negative diatribe, ... same to you."
+    },
+    {
+      "uid": 244285,
+      "toxic_score": 0.0024035077076405287,
+      "comment_text": "Jesus appointed 12 apostles as heirs to 12 tribes, not to exluce women. Apostles are witnesses to the resurrection. Mary Magdalene was the first. Before Peter. Before John. The whole we can't because Jesus didn't is superstition. Any reason that can pass the laugh test?"
+    },
+    {
+      "uid": 348263,
+      "toxic_score": 0.0007650312618352473,
+      "comment_text": "Exposure of the newbies to Alaska devoid of historical knowledge."
+    },
+    {
+      "uid": 306304,
+      "toxic_score": 0.0072963354177773,
+      "comment_text": "I didn't flag your comment.  Nor am I a \"left-wing loon\"  Now, that is an uncivil comment, but I won't flag that one either.  I prefer that it remain up to be read by all, so they can judge for themselves the quality of your mind.\n\nEach time I post, I have to rate two to five comments for civility, and the authors of those comments are unknown to me.  Everyone posting here, I assume, does the same.  I doubt your comment was flagged by anyone.  Probably your fellow posters felt it didn't meet civility standards, and with good reason.\n\nSo all I can suggest is, deal with it."
+    },
+    {
+      "uid": 193024,
+      "toxic_score": 0.0008844869444146752,
+      "comment_text": "Once again, I fail to see how. It is none of their business whether you decide to work or not as long as you are legally declaring any income that you make. \n\nAfter all, they are trying to encourage baby boomers to remain in the work force. This would be  a detriment. However I have to admit that Trudeau is sending out very mixed messages on immigrants so they could be confused as to where they are going on senior's benefits as well."
+    },
+    {
+      "uid": 33798,
+      "toxic_score": 0.0006509699742309749,
+      "comment_text": "You are right, Greenpeace's use of hyperbole and bad science is well known and to be deplored. Having said that there is a real issue here around the effect logging has on the local Cree ability to use the forest, to run their trap lines and to live (reasonably) sustainably on their traditional lands. There is the issue of the effect logging has on caribou. Simply to say that this is about preserving jobs in the forest industry is to deny and ignore the fact that the preservation of the boreal forest and all its creatures and biodiversity is vastly more important to us all than being able to harvest a few more two-by-fours. If Greenpeace report to hyperbole to make their case (and they do) then so do Resolute. There probably is a compromise to be found, but Resolute going head to head with Greenpeace isn't the way to find it."
+    },
+    {
+      "uid": 239375,
+      "toxic_score": 0.06588905304670334,
+      "comment_text": "Kathleen K. Kearon, your prattle about \"states' rights\" reminds me that the only HONEST ‘anti-abortionist’ I ever heard speak was Tom Metzger, former Grand Dragon of the Ku Klux Klan. When asked his position on abortion, he said: “We oppose abortion for white women. We are in favor of abortion for non-white women.”\n\nAnd that is the TRUE position of these white so-called ‘conservative Christians.’ But unlike Metzger they don’t have the guts to admit it. And that includes ‘Trumpy the Clown.’"
+    },
+    {
+      "uid": 378867,
+      "toxic_score": 0.0012490602675825357,
+      "comment_text": "Both pretend to help the middle class, Trump by reducing the benefits to the poor and Trudeau by running up the deficit. Both see infrastructure as the answer to growth, NOT. Trump wants to cut taxes and regulations , Trudeau want to add to them and manage the  economy through the government policies.\n\nBoth are screw-ups. \n\nTrump of course has an advantage, namely the wealth of the to 1%. He can tap into that huge reservoir of income whereas the Canadian 1% is much poorer and Trudeau as basically taped out that tax market."
+    },
+    {
+      "uid": 18778,
+      "toxic_score": 0.011725218035280704,
+      "comment_text": "an actor's soul, an actor's reality......best option, pull the talking in the third person routine again  \" \"does Justin Trudeau not love the middle class, of course not !, I live the middle class in my very bones !! \" \n\nor, bring a Sally Ann representative to these functions with a collection bowl...."
+    },
+    {
+      "uid": 118382,
+      "toxic_score": 0.0006348576862365007,
+      "comment_text": "The new Bail schedule that \"Saves\" time and money may have been in play..."
+    },
+    {
+      "uid": 157218,
+      "toxic_score": 0.02071342244744301,
+      "comment_text": "So the person who nailed Jesus to the cross lacked full knowledge of what he was doing. Are we supposed to believe that we are just as/more ignorant of God's commandments today when we have access to the Bible, the CCC, and Church teaching at our fingertips with the Internet?  Are we really that incapable?"
+    },
+    {
+      "uid": 160880,
+      "toxic_score": 0.0006830383790656924,
+      "comment_text": "So \"Obama is working behind the scenes to rebuild the Democrat Party\". Seems the proper thing for him to do since he is the one person most responsible for destroying it. (grammar correction)"
+    },
+    {
+      "uid": 347480,
+      "toxic_score": 0.0009152314160019159,
+      "comment_text": "Fairbanks, You live in a fantasy world if you believe the Seward Highway is \"just fine.\"  More posted speed reductions are not an answer. Excessive speed is not the cause of Seward Highway accidents.  People will drive a reasonable speed for conditions regardless of postings. The reason for accidents on that highway is passing in limited visibility situations and vehicles drifting into the opposing lane.  It is time to fix the road by straightening and relocation."
+    },
+    {
+      "uid": 158051,
+      "toxic_score": 0.47475045919418335,
+      "comment_text": "So now you're a white supremacist if you want immigration laws enforced. Mexico has very strict immigration laws which they enforce but it's racist to enforce ours."
+    },
+    {
+      "uid": 72565,
+      "toxic_score": 0.0008490981417708099,
+      "comment_text": "We vanquished those diseases  between roughly 1930 and 1990. Insulin, penicillin, streptomycin, cortisone, polio vaccine, transplants, dialysis, MRIs were not products of the current industrial research system. Despite ballooning costs and almost daily announcements in the media of \"miracle therapies\", there haven't been any real \"breakthroughs\" in about  a generation while life expectancy has plateaued or is actually declining in the U.S. and U.K.\nAnother 10-15 years of this stagnation and the public at large will be clamoring for cuts to \"research\"."
+    },
+    {
+      "uid": 393531,
+      "toxic_score": 0.0005594644462689757,
+      "comment_text": "Any chance our governments could take a portion of these increased profits and use them to provide better care for our seniors? No? Oh well. Enjoy your private jets and luxury yachts, CIBC executives and shareholders."
+    },
+    {
+      "uid": 102028,
+      "toxic_score": 0.1617365926504135,
+      "comment_text": "They like people who order bombing raids on defenseless civilians.  That's the kind of damaged people they are."
+    }
+  ]
+}

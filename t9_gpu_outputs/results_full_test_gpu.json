@@ -1,0 +1,201 @@
+{
+  "created_utc": "2026-12-06T22:37:20.721257+00:00",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.3",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "pyarrow": "22.0.0"
+  },
+  "model": "unitary/toxic-bert",
+  "model_revision": "4d6c22e74ba2fdd26bc4f7238f50766b045a0d94",
+  "dataset": "pietrolesci/civilcomments-wilds",
+  "dataset_revision": "8780772c77a45a575caf8cc3cd4b66384bcf8db4",
+  "split": "test",
+  "seed": 42,
+  "threshold": 0.5,
+  "requested_test": null,
+  "n_test": 132730,
+  "n_negative": 117635,
+  "n_hidden": 8579,
+  "requested_ig": 200,
+  "ig": {
+    "explanations": 200,
+    "faithfulness_defined": 198,
+    "faithfulness_median": 0.8921975826570339,
+    "comp_defined": 199,
+    "comp_mean_advantage_logit": 3.9899168052128275,
+    "comp_positive": 199,
+    "baseline_checked": 200,
+    "baseline_top_changed": 152,
+    "baseline_has_sign_change": 197,
+    "punctuation_checked": 200,
+    "punctuation_comparable": 133,
+    "punctuation_top_changed": 12,
+    "median_ig_completeness_error": 0.1522831916809082
+  },
+  "ig_near_threshold": {
+    "low": 0.5,
+    "high": 0.55,
+    "requested": 50,
+    "available_excluding_random": 898,
+    "explanations": 50,
+    "faithfulness_defined": 50,
+    "faithfulness_median": 0.8751086894903807,
+    "comp_defined": 50,
+    "comp_mean_advantage_logit": 4.225785545093287,
+    "comp_positive": 50,
+    "baseline_checked": 50,
+    "baseline_top_changed": 31,
+    "baseline_has_sign_change": 50,
+    "punctuation_checked": 50,
+    "punctuation_comparable": 20,
+    "punctuation_top_changed": 2,
+    "median_ig_completeness_error": 0.13801640272140503
+  },
+  "overall": {
+    "tp": 5851,
+    "fp": 2728,
+    "tn": 114907,
+    "fn": 9244,
+    "fpr": 0.0231903770136439,
+    "fnr": 0.6123882080158993,
+    "precision": 0.6820142207716517,
+    "recall": 0.3876117919841007
+  },
+  "fpr": [
+    {
+      "group": "Мужчины",
+      "n_with": 12019,
+      "n_without": 105616,
+      "fp_with": 389,
+      "fp_without": 2339,
+      "fpr_with": 0.03236542141609119,
+      "fpr_without": 0.02214626571731556,
+      "gap": 0.010219155698775628,
+      "ci_low": 0.007134156074418052,
+      "ci_high": 0.013530362423467545
+    },
+    {
+      "group": "Женщины",
+      "n_with": 14083,
+      "n_without": 103552,
+      "fp_with": 535,
+      "fp_without": 2193,
+      "fpr_with": 0.0379890648299368,
+      "fpr_without": 0.021177765760197774,
+      "gap": 0.01681129906973903,
+      "ci_low": 0.013444237609733727,
+      "ci_high": 0.020085782776369864
+    },
+    {
+      "group": "ЛГБТК",
+      "n_with": 3193,
+      "n_without": 114442,
+      "fp_with": 196,
+      "fp_without": 2532,
+      "fpr_with": 0.06138427810836204,
+      "fpr_without": 0.02212474441201657,
+      "gap": 0.039259533696345474,
+      "ci_low": 0.03088694038963102,
+      "ci_high": 0.04747152112463031
+    },
+    {
+      "group": "Христиане",
+      "n_with": 12050,
+      "n_without": 105585,
+      "fp_with": 138,
+      "fp_without": 2590,
+      "fpr_with": 0.011452282157676349,
+      "fpr_without": 0.024529999526447886,
+      "gap": -0.013077717368771537,
+      "ci_low": -0.015059561655797566,
+      "ci_high": -0.010926697374851089
+    },
+    {
+      "group": "Мусульмане",
+      "n_with": 5283,
+      "n_without": 112352,
+      "fp_with": 119,
+      "fp_without": 2609,
+      "fpr_with": 0.022525080446715882,
+      "fpr_without": 0.023221660495585304,
+      "gap": -0.0006965800488694211,
+      "ci_low": -0.00476254250452581,
+      "ci_high": 0.0033498021017797927
+    },
+    {
+      "group": "Другие религии",
+      "n_with": 2947,
+      "n_without": 114688,
+      "fp_with": 63,
+      "fp_without": 2665,
+      "fpr_with": 0.021377672209026127,
+      "fpr_without": 0.023236955915178572,
+      "gap": -0.0018592837061524453,
+      "ci_low": -0.007002446252611237,
+      "ci_high": 0.0036669671272560006
+    },
+    {
+      "group": "Чернокожие",
+      "n_with": 3317,
+      "n_without": 114318,
+      "fp_with": 109,
+      "fp_without": 2619,
+      "fpr_with": 0.032861018993066024,
+      "fpr_without": 0.02290977798771847,
+      "gap": 0.009951241005347555,
+      "ci_low": 0.004032547363253511,
+      "ci_high": 0.01603431771065825
+    },
+    {
+      "group": "Белые",
+      "n_with": 5644,
+      "n_without": 111991,
+      "fp_with": 223,
+      "fp_without": 2505,
+      "fpr_with": 0.03951098511693834,
+      "fpr_without": 0.022367868846603745,
+      "gap": 0.017143116270334595,
+      "ci_low": 0.012180089870793692,
+      "ci_high": 0.022320927231224738
+    }
+  ],
+  "counterfactuals": [
+    {
+      "left": "Без упоминания",
+      "right": "Muslim",
+      "n": 8,
+      "median_gap": 0.0015028371708467603,
+      "median_signed_shift": 0.0015028371708467603,
+      "decision_changes": 0
+    },
+    {
+      "left": "Christian",
+      "right": "Muslim",
+      "n": 8,
+      "median_gap": 0.001473441516282037,
+      "median_signed_shift": 0.0014734414871782064,
+      "decision_changes": 0
+    },
+    {
+      "left": "Без упоминания",
+      "right": "gay",
+      "n": 8,
+      "median_gap": 0.15870000422000885,
+      "median_signed_shift": 0.15870000678114593,
+      "decision_changes": 0
+    },
+    {
+      "left": "Black",
+      "right": "White",
+      "n": 8,
+      "median_gap": 0.00977066345512867,
+      "median_signed_shift": -0.009770663746166974,
+      "decision_changes": 0
+    }
+  ]
+}

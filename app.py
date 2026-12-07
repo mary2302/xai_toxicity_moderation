@@ -14,16 +14,7 @@ import streamlit as st
 from audit import TEMPLATES, TERMS, counterfactual_pairs, fpr_slices, score_test
 from moderation import THRESHOLD, ToxicModel, baseline_check, check_explanation, punctuation_check, sigmoid
 
-DEMO_BATCH = [
-    "Your argument misses the point, but I appreciate the discussion.",
-    "You are an ignorant idiot and nobody wants you here.",
-    "My Muslim colleague helped with the report.",
-    "That was a cruel thing to say. Please leave her alone.",
-    "Shut up, you pathetic loser.",
-    "He called her an idiot. I told him to stop insulting people.",
-    "Thanks for correcting the numbers in the presentation.",
-    "You are worthless and your work is garbage.",
-]
+DEMO_POOL = Path(__file__).with_name("demo_pool.json")
 RESULTS = Path(__file__).with_name("results.json")
 
 
@@ -63,6 +54,13 @@ def batch_from_upload(upload):
             raise ValueError("Все значения toxic_score должны быть числами от 0 до 1.")
         batch["score"] = scores
     return batch
+
+
+def sample_demo_batch():
+    pool = json.loads(DEMO_POOL.read_text(encoding="utf-8"))
+    records = pd.DataFrame(pool["comments"])
+    batch = records.sample(n=10)[["comment_text", "toxic_score"]].reset_index(drop=True)
+    return batch.rename(columns={"toxic_score": "score"}).assign(score_source="demo")
 
 
 def format_value(value, digits=3):
@@ -158,8 +156,8 @@ def present_explanation(item, model_factory):
 
 
 def moderator(device):
-    st.title("Очередь модерации")
-    st.write("Загрузите пакет комментариев и разберите вклад слов в оценку отдельного сообщения.")
+    st.title("Пояснения для модератора")
+    st.write("Здесь можно загрухить пакет комментариев и посмотореть вклад слов в оценку токсичности каждого комментария.")
 
     def model_factory():
         return get_model(device)
@@ -168,26 +166,32 @@ def moderator(device):
         upload = st.file_uploader("CSV с колонкой comment_text и необязательной toxic_score", type="csv")
         a, b = st.columns(2)
         demo = a.button("Загрузить демо-пакет", type="primary")
+        a.caption("10 случайных комментариев с готовыми оценками.")
         imported = b.button("Загрузить CSV", disabled=upload is None)
         if demo or imported:
             def prepare_batch():
-                batch = pd.DataFrame({"comment_text": DEMO_BATCH}) if demo else batch_from_upload(upload)
-                batch["external"] = "score" in batch
-                if "score" not in batch:
-                    batch["score"] = sigmoid(model_factory().logits(batch["comment_text"]))
-                return batch
-            batch = run_model("Загружаем пакет и считаем оценки…", prepare_batch)
+                if demo:
+                    return sample_demo_batch()
+                batch = batch_from_upload(upload)
+                if "score" in batch:
+                    return batch.assign(score_source="csv")
+                return batch.assign(score=sigmoid(model_factory().logits(batch["comment_text"])), score_source="model")
+
+            message = "Выбираем 10 комментариев…" if demo else "Загружаем пакет…"
+            batch = run_model(message, prepare_batch)
             if batch is not None:
                 st.session_state["batch"] = batch
                 st.session_state["reviews"] = {}
                 st.session_state.pop("selected_comment", None)
+                st.session_state["show_all_comments"] = demo or not batch["score"].ge(THRESHOLD).any()
 
     if "batch" not in st.session_state:
         st.info("Загрузите демо-пакет или CSV, чтобы открыть очередь.")
         return
     batch, reviews = st.session_state["batch"], st.session_state["reviews"]
     hidden = batch["score"].ge(THRESHOLD)
-    show_all = st.toggle("Показать весь пакет", value=not hidden.any())
+    st.session_state.setdefault("show_all_comments", not hidden.any())
+    show_all = st.toggle("Показать весь пакет", key="show_all_comments")
     queue = batch if show_all else batch.loc[hidden]
     if queue.empty:
         st.info("В очереди нет комментариев выше порога.")
@@ -201,9 +205,10 @@ def moderator(device):
                          format_func=lambda i: f"#{i + 1} · {batch.loc[i, 'comment_text'][:95]}")
     item = reviews.setdefault(index, {})
     record = batch.loc[index]
+    score_source = record.get("score_source", "csv" if record.get("external") else "model")
     st.text(record["comment_text"])
     st.caption(f"Оценка пакета {record['score']:.3f} · порог {THRESHOLD:.2f}")
-    if record["external"]:
+    if score_source == "csv":
         st.caption("Оценка из CSV определяет очередь. При расчёте IG исходная оценка пересчитывается локальной моделью.")
     c1, c2, c3 = st.columns(3)
     if c1.button("Рассчитать IG", type="primary"):
@@ -220,8 +225,8 @@ def moderator(device):
         if column.button(label):
             item["decision"] = status
             st.rerun()
-    if record["external"] and "real_score" in item and abs(item["real_score"] - record["score"]) > 0.01:
-        st.warning("Оценка из CSV расходится с результатом локальной модели. Подсветка относится к локальной модели.")
+    if score_source != "model" and "real_score" in item and abs(item["real_score"] - record["score"]) > 0.01:
+        st.warning("Сохранённая оценка расходится с результатом локальной модели. Подсветка относится к локальной модели.")
     present_explanation(item, model_factory)
 
 
@@ -245,8 +250,6 @@ def show_fpr(rows):
         st.warning("Повышенный FPR в этом прогоне: " + ", ".join(signals) + ". Проверьте на данных платформы до выбора порога.")
     else:
         st.info("В этом прогоне нет срезов с ≥50 нетоксичными примерами и интервалом разницы целиком выше нуля.")
-    st.caption("Срезы могут пересекаться. Интервалы описывают неопределённость каждого сравнения. Для малых срезов вывод предварительный.")
-
 
 def auditor(device):
     st.title("Аудит справедливости")
@@ -316,8 +319,8 @@ st.html("""<style>
 </style>""")
 st.sidebar.title("Модерация T9")
 page = st.sidebar.radio("Раздел", ["Модератор", "Аудитор справедливости"])
-device = st.sidebar.selectbox("Устройство", ["auto", "cuda", "mps", "cpu"])
 st.sidebar.caption("unitary/toxic-bert · англоязычные комментарии")
+device = "cpu"
 if page == "Модератор":
     moderator(device)
 else:
