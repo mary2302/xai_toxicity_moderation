@@ -157,15 +157,15 @@ def present_explanation(item, model_factory):
 
 def moderator(device):
     st.title("Пояснения для модератора")
-    st.write("Здесь можно загрузить пакет комментариев и посмотреть вклад каждого слова в оценку токсичности")
+    st.write("Здесь можно загрузить данные с комментариями и посмотреть вклад каждого слова в оценку токсичности")
 
     def model_factory():
         return get_model(device)
 
-    with st.expander("Загрузить пакет", expanded="batch" not in st.session_state):
+    with st.expander("Загрузить данные", expanded="batch" not in st.session_state):
         upload = st.file_uploader("CSV с колонкой comment_text и необязательной toxic_score", type="csv")
         a, b = st.columns(2)
-        demo = a.button("Загрузить демо-пакет", type="primary")
+        demo = a.button("Загрузить демо данные", type="primary")
         a.caption("10 случайных комментариев с готовыми оценками.")
         imported = b.button("Загрузить CSV", disabled=upload is None)
         if demo or imported:
@@ -177,7 +177,7 @@ def moderator(device):
                     return batch.assign(score_source="csv")
                 return batch.assign(score=sigmoid(model_factory().logits(batch["comment_text"])), score_source="model")
 
-            message = "Выбираем 10 комментариев…" if demo else "Загружаем пакет…"
+            message = "Выбираем 10 комментариев…" if demo else "Загружаем данные…"
             batch = run_model(message, prepare_batch)
             if batch is not None:
                 st.session_state["batch"] = batch
@@ -186,12 +186,12 @@ def moderator(device):
                 st.session_state["show_all_comments"] = demo or not batch["score"].ge(THRESHOLD).any()
 
     if "batch" not in st.session_state:
-        st.info("Загрузите демо-пакет или CSV, чтобы открыть очередь.")
+        st.info("Загрузите демо данные или CSV, чтобы открыть очередь.")
         return
     batch, reviews = st.session_state["batch"], st.session_state["reviews"]
     hidden = batch["score"].ge(THRESHOLD)
     st.session_state.setdefault("show_all_comments", not hidden.any())
-    show_all = st.toggle("Показать весь пакет", key="show_all_comments")
+    show_all = st.toggle("Показать все комментарии", key="show_all_comments")
     queue = batch if show_all else batch.loc[hidden]
     if queue.empty:
         st.info("В очереди нет комментариев выше порога.")
@@ -207,7 +207,7 @@ def moderator(device):
     record = batch.loc[index]
     score_source = record.get("score_source", "csv" if record.get("external") else "model")
     st.text(record["comment_text"])
-    st.caption(f"Оценка пакета {record['score']:.3f} · порог {THRESHOLD:.2f}")
+    st.caption(f"Скор {record['score']:.3f} · порог {THRESHOLD:.2f}")
     if score_source == "csv":
         st.caption("Оценка из CSV определяет очередь. При расчёте IG исходная оценка пересчитывается локальной моделью.")
     c1, c2, c3 = st.columns(3)
